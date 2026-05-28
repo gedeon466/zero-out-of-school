@@ -1,10 +1,11 @@
-import { FiHome, FiUsers, FiUserPlus, FiMail, FiLogOut } from 'react-icons/fi';
+import { FiHome, FiUsers, FiUserPlus, FiCheckSquare, FiMail, FiLogOut } from 'react-icons/fi';
 import { useLocation } from 'react-router-dom';
 
 const links = [
   { to: '/dashboard', label: 'Dashboard', icon: FiHome },
   { to: '/total-children', label: 'All Children', icon: FiUsers },
   { to: '/add-child', label: 'Add Child', icon: FiUserPlus },
+  { to: '/attendance', label: 'Attendance', icon: FiCheckSquare },
   { to: '/parent-letters', label: 'Parent Letters', icon: FiMail },
 ];
 
